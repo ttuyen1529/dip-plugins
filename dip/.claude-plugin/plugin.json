@@ -1,0 +1,22 @@
+{
+  "name": "dip",
+  "version": "0.1.0",
+  "description": "Run business rules that a person approved in DIP (Decision Intelligence Platform) instead of letting the model decide: refunds, discounts, credit checks, intake. Every answer comes from the locked rule version and leaves a trace. Propose rule changes for a person to approve, record decisions your own agent made, and read the conformance report.",
+  "author": {
+    "name": "Minh Dang Co., Ltd.",
+    "url": "https://dip.minhdangco.com"
+  },
+  "homepage": "https://dip.minhdangco.com/en/ai-assistants",
+  "repository": "https://github.com/ttuyen1529/dip-plugins",
+  "license": "Apache-2.0",
+  "keywords": [
+    "business rules",
+    "decisioning",
+    "approval",
+    "audit",
+    "governance",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://dip.minhdangco.com/en/data-policy"
+}

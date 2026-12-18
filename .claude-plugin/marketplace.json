@@ -1,0 +1,17 @@
+{
+  "name": "dip",
+  "owner": {
+    "name": "Minh Dang Co., Ltd.",
+    "url": "https://dip.minhdangco.com"
+  },
+  "metadata": {
+    "description": "Plugins for DIP (Decision Intelligence Platform): run business rules a person approved, with a trace for every answer."
+  },
+  "plugins": [
+    {
+      "name": "dip",
+      "source": "./dip",
+      "description": "Run approved business rules from DIP, propose rule changes for a person to approve, and audit what your agents decided."
+    }
+  ]
+}

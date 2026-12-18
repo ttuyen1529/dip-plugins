@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "dip": {
+      "type": "http",
+      "url": "https://dip.minhdangco.com/mcp",
+      "oauth": {
+        "clientId": "dip-mcp-local",
+        "callbackPort": 8765
+      }
+    }
+  }
+}
