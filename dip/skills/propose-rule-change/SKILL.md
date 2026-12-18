@@ -16,11 +16,12 @@ proposal cannot approve it. Your work ends with a link to the review desk.
    new value, and why. Ask when the request is ambiguous.
 3. **Propose it.** Call `propose_rule_change` with `edits` (`ruleSet`, `ruleId`, `set` of column → cell text, `enabled`,
    `description`, or `addRule`) and a short `reason`. When the rule's description states the value you change (a threshold, a
-   list), rewrite the `description` in the same edit, in the rule's language. To change an open proposal, call
+   list), rewrite the `description` in the same edit, in the rule's language. When a policy step's reason names it too (see
+   `policySteps` from `get_change_proposal`), rewrite it with `reasons` (`step`, `rule`, `reason`). To change an open proposal, call
    `update_change_proposal` with the `etag` you read.
 4. **Check the impact.** Call `preview_change_proposal`. Tell the user which test cases now give a different outcome and whether
-   any check failed. A lint item `CHANGE.STALE_TEXT` means a description or a policy reason still names the old value: fix the
-   description with an edit; tell the user that a policy reason is changed on the web. A changed test case that now fails is
+   any check failed. A lint item `CHANGE.STALE_TEXT` means a description or a policy reason still names the old value: fix a
+   description with an edit and a policy reason with `reasons` in `update_change_proposal`. A changed test case that now fails is
    accepted by the person on the review page, not by you. If `get_review_notes` returns notes from a reviewer, answer them with a new edit, not in chat only.
 5. **Hand over.** Give the user the `reviewUrl`. Say clearly that the change is **not live** until a person approves it there.
 
